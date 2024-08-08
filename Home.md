@@ -1,38 +1,38 @@
 Welcome to the dotfiles wiki!
 
-https://github.com/user-attachments/assets/76cbe605-8e25-4bef-8aa4-7b5e78d71bb0
+https://github.com/user-attachments/assets/c9d12e4f-6b14-4f8d-bb06-8170e3267be1
 
-```bash
-### Installing arch keyring
-sudo pacman --noconfirm -S archlinux-keyring
-sudo pacman -Syyu
+ - **Lockscreen:** 
 
-### Installing all pacman packages
-yay --noconfirm -S hyprland-hidpi-xprop-git hypridle hyprlock xdg-desktop-portal-hyprland xdg-desktop-portal-gtk waybar brillo cliphist wl-clip-persist dunst xsettingsd nwg-look qt6ct qt5ct thunar mpv htop man-db tldr gvfs-mtp ntfs-3g ripgrep noto-fonts nodejs npm python python-pip base base-devel cmake zip unzip ninja tree-sitter curl clang firefox firefox-developer-edition bluez bluez-utils blueman batsignal network-manager-applet freetube-bin
+<!-- Png: High Quality -->
+ ![Lockscreen](https://github.com/user-attachments/assets/832b0e76-19b6-47f9-9bf1-36c9142a908c) 
+<!-- Jpeg: Low Quality -->
+<!--![Lockscreen](https://github.com/user-attachments/assets/20866efd-b3d4-470f-a48b-2083212d4db7)-->
 
+- **Waybar and Wallpaper:**
 
-### Installing all yay packages
-yay -S vimix-gtk-themes tela-icon-theme ttf-firacode-nerd neovim tree-sitter ctags rofi-wayland rofi-calc-git rofi-emoji-git tesseract tesseract-data-eng local/tesseract-data-hin easyeffects grimblast-git libinput-gestures
+<!-- Png: High Quality -->
+![Wallpaper](https://github.com/user-attachments/assets/fd94b69c-f9cf-41e1-88bb-89d42fabd983)
+<!-- Jpeg: Low Quality -->
+<!--![Wallpaper](https://github.com/user-attachments/assets/97116189-675d-47c8-b307-2b133089730d)-->
 
-#sudo pacman -S gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-plugin-pipewire;
-yay -S pipewire wireplumber pipewire-alsa pipewire-jack pipewire-pulse yt-dlp-git
+- **Application Launcher:**
 
-##Java stuff
-pacman --noconfirm -S jdk-openjdk jdk11-openjdk jdk8-openjdk
+<!-- Png: High Quality -->
+![Rofi](https://github.com/user-attachments/assets/afef95e3-bfcd-458e-b2fd-0526af8dfacf)
+<!-- Jpeg: Low Quality -->
+<!--![Rofi](https://github.com/user-attachments/assets/9c74af34-a299-48e4-bbfc-78e00a054501)-->
 
-#force vimix-dark-grey over libadwaita
-mkdir -p ~/.config/gtk-4.0/
-ln -sf /usr/share/themes/vimix-dark-grey/gtk-4.0/{assets,gtk.css,gtk-dark.css} ~/.config/gtk-4.0/
+- **Neovim:**
 
-# adding user to video group so that he can change brightness
-sudo usermod -a -G video $USER
-sudo usermod -a -G input $USER
+<!-- Png: High Quality -->
+![Neovim](https://github.com/user-attachments/assets/3dfcbae8-9a3a-42e0-8847-88044e3da69f)
+<!-- Jpeg: Low Quality -->
+<!--![Neovim](https://github.com/user-attachments/assets/a3200ae3-e055-4c16-aeaa-aff24677f54d)-->
 
-### Placing and setting wallpaper and lockscreen for first time
-sudo mkdir -p /usr/share/backgrounds/wallpapers && sudo cp -r wallpapers/* /usr/share/backgrounds/wallpapers
-sudo chmod 644 /usr/share/backgrounds/wallpapers/*
-sudo chown root:root /usr/share/backgrounds/wallpapers/*
+- **Applications:**
 
-# edit /etc/systemd/system/getty@tty1.service.d/autologin.conf
-# copy all required files accordingly
-```
+<!-- Png: High Quality -->
+![Applications](https://github.com/user-attachments/assets/99c949e6-86d2-4f70-8f7d-8dc2801f4c72)
+<!-- Jpeg: Low Quality -->
+<!--![Applications](https://github.com/user-attachments/assets/43d66dfa-85f6-4024-87ef-0ad6afdfe4a9)-->
