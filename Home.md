@@ -1,0 +1,36 @@
+Welcome to the dotfiles wiki!
+
+```bash
+### Installing arch keyring
+sudo pacman --noconfirm -S archlinux-keyring
+sudo pacman -Syyu
+
+### Installing all pacman packages
+yay --noconfirm -S hyprland-hidpi-xprop-git hypridle hyprlock xdg-desktop-portal-hyprland xdg-desktop-portal-gtk waybar brillo cliphist wl-clip-persist dunst xsettingsd nwg-look qt6ct qt5ct thunar mpv htop man-db tldr gvfs-mtp ntfs-3g ripgrep noto-fonts nodejs npm python python-pip base base-devel cmake zip unzip ninja tree-sitter curl clang firefox firefox-developer-edition bluez bluez-utils blueman batsignal network-manager-applet freetube-bin
+
+
+### Installing all yay packages
+yay -S vimix-gtk-themes tela-icon-theme ttf-firacode-nerd neovim tree-sitter ctags rofi-wayland rofi-calc-git rofi-emoji-git tesseract tesseract-data-eng local/tesseract-data-hin easyeffects grimblast-git libinput-gestures
+
+#sudo pacman -S gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-plugin-pipewire;
+yay -S pipewire wireplumber pipewire-alsa pipewire-jack pipewire-pulse yt-dlp-git
+
+##Java stuff
+pacman --noconfirm -S jdk-openjdk jdk11-openjdk jdk8-openjdk
+
+#force vimix-dark-grey over libadwaita
+mkdir -p ~/.config/gtk-4.0/
+ln -sf /usr/share/themes/vimix-dark-grey/gtk-4.0/{assets,gtk.css,gtk-dark.css} ~/.config/gtk-4.0/
+
+# adding user to video group so that he can change brightness
+sudo usermod -a -G video $USER
+sudo usermod -a -G input $USER
+
+### Placing and setting wallpaper and lockscreen for first time
+sudo mkdir -p /usr/share/backgrounds/wallpapers && sudo cp -r wallpapers/* /usr/share/backgrounds/wallpapers
+sudo chmod 644 /usr/share/backgrounds/wallpapers/*
+sudo chown root:root /usr/share/backgrounds/wallpapers/*
+
+# edit /etc/systemd/system/getty@tty1.service.d/autologin.conf
+# copy all required files accordingly
+```
