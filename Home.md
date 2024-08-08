@@ -1,5 +1,7 @@
 Welcome to the dotfiles wiki!
 
+https://github.com/user-attachments/assets/76cbe605-8e25-4bef-8aa4-7b5e78d71bb0
+
 ```bash
 ### Installing arch keyring
 sudo pacman --noconfirm -S archlinux-keyring
